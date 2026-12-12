@@ -1,0 +1,1053 @@
+{
+  "schema": 2,
+  "modelName": "UtopiaXC · 2K NB3 Live2D",
+  "version": "2.0.0-utopiaxc-nb3",
+  "headPivot": [
+    1050,
+    730
+  ],
+  "neckPivot": [
+    1050,
+    805
+  ],
+  "eyeLCenter": [
+    1100,
+    623
+  ],
+  "eyeRCenter": [
+    1000,
+    623
+  ],
+  "mouthCenter": [
+    1050,
+    692
+  ],
+  "bust": false,
+  "canvasWidth": 2100,
+  "canvasHeight": 2800,
+  "parts": [
+    {
+      "id": "back_hair",
+      "name": "Back Hair (3-Step)",
+      "nameZh": "后发与斗篷背影",
+      "group": "hair",
+      "zIndex": 0,
+      "pivot": [
+        1050,
+        510
+      ],
+      "meshCols": 16,
+      "meshRows": 14,
+      "src": "./characters/utopiaxc/parts/back_hair.png",
+      "bounds": {
+        "x": 683,
+        "y": 417,
+        "w": 746,
+        "h": 894
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "arm_R",
+      "name": "Right Arm & Sleeve",
+      "nameZh": "右臂与学院袖",
+      "group": "body",
+      "zIndex": 1,
+      "pivot": [
+        872,
+        830
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/utopiaxc/parts/arm_R.png",
+      "bounds": {
+        "x": 545,
+        "y": 786,
+        "w": 438,
+        "h": 713
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "arm_L",
+      "name": "Left Arm & Sleeve",
+      "nameZh": "左臂与学院袖",
+      "group": "body",
+      "zIndex": 2,
+      "pivot": [
+        1228,
+        830
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/utopiaxc/parts/arm_L.png",
+      "bounds": {
+        "x": 1123,
+        "y": 786,
+        "w": 436,
+        "h": 713
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "body_inner",
+      "name": "Inner Jabot, Shirt & Boots",
+      "nameZh": "内搭领饰与靴袜",
+      "group": "body",
+      "zIndex": 3,
+      "pivot": [
+        1050,
+        805
+      ],
+      "meshCols": 16,
+      "meshRows": 36,
+      "src": "./characters/utopiaxc/parts/body_inner.png",
+      "bounds": {
+        "x": 849,
+        "y": 707,
+        "w": 408,
+        "h": 1970
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "neck_shadow",
+      "name": "Dynamic Chin Shadow",
+      "nameZh": "动态下颌颈影",
+      "group": "body",
+      "zIndex": 4,
+      "pivot": [
+        1050,
+        742
+      ],
+      "meshCols": 6,
+      "meshRows": 4,
+      "src": "./characters/utopiaxc/parts/neck_shadow.png",
+      "bounds": {
+        "x": 1005,
+        "y": 710,
+        "w": 92,
+        "h": 65
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "body_inner"
+    },
+    {
+      "id": "skirt_pleated",
+      "name": "Pleated Skirt & Lace",
+      "nameZh": "酒红百褶裙（布料物理）",
+      "group": "body",
+      "zIndex": 5,
+      "pivot": [
+        1050,
+        1145
+      ],
+      "meshCols": 16,
+      "meshRows": 14,
+      "src": "./characters/utopiaxc/parts/skirt_pleated.png",
+      "bounds": {
+        "x": 744,
+        "y": 1123,
+        "w": 618,
+        "h": 522
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "jacket_torso",
+      "name": "Tailcoat & Capelet",
+      "nameZh": "燕尾西装与肩披风",
+      "group": "body",
+      "zIndex": 6,
+      "pivot": [
+        1050,
+        860
+      ],
+      "meshCols": 14,
+      "meshRows": 12,
+      "src": "./characters/utopiaxc/parts/jacket_torso.png",
+      "bounds": {
+        "x": 642,
+        "y": 741,
+        "w": 821,
+        "h": 1115
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "waist_ribbon",
+      "name": "Leather Waist Belt",
+      "nameZh": "束腰皮带",
+      "group": "accessory",
+      "zIndex": 7,
+      "pivot": [
+        1050,
+        1150
+      ],
+      "meshCols": 10,
+      "meshRows": 6,
+      "src": "./characters/utopiaxc/parts/waist_ribbon.png",
+      "bounds": {
+        "x": 928,
+        "y": 1116,
+        "w": 279,
+        "h": 73
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "ribbon_R",
+      "name": "Brass Pocket Watch",
+      "nameZh": "黄铜怀表挂链",
+      "group": "accessory",
+      "zIndex": 8,
+      "pivot": [
+        959,
+        1195
+      ],
+      "meshCols": 6,
+      "meshRows": 12,
+      "src": "./characters/utopiaxc/parts/ribbon_R.png",
+      "bounds": {
+        "x": 862,
+        "y": 1179,
+        "w": 149,
+        "h": 176
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hip_pouch_ribbon_L",
+      "name": "Leather Satchel & Key",
+      "nameZh": "复古腰包与铜钥匙",
+      "group": "accessory",
+      "zIndex": 9,
+      "pivot": [
+        1159,
+        1195
+      ],
+      "meshCols": 10,
+      "meshRows": 16,
+      "src": "./characters/utopiaxc/parts/hip_pouch_ribbon_L.png",
+      "bounds": {
+        "x": 1067,
+        "y": 1179,
+        "w": 250,
+        "h": 211
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "ear_R",
+      "name": "Right Ear",
+      "nameZh": "右耳（反视差景深）",
+      "group": "head",
+      "zIndex": 10,
+      "pivot": [
+        946,
+        632
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/utopiaxc/parts/ear_R.png",
+      "bounds": {
+        "x": 935,
+        "y": 593,
+        "w": 43,
+        "h": 72
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "ear_L",
+      "name": "Left Ear",
+      "nameZh": "左耳（反视差景深）",
+      "group": "head",
+      "zIndex": 11,
+      "pivot": [
+        1154,
+        632
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/utopiaxc/parts/ear_L.png",
+      "bounds": {
+        "x": 1123,
+        "y": 593,
+        "w": 43,
+        "h": 72
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "face_base",
+      "name": "Earless Face (4x4 Bezier)",
+      "nameZh": "无耳脸部底模（四阶贝塞尔）",
+      "group": "head",
+      "zIndex": 12,
+      "pivot": [
+        1050,
+        730
+      ],
+      "meshCols": 14,
+      "meshRows": 14,
+      "src": "./characters/utopiaxc/parts/face_base.png",
+      "bounds": {
+        "x": 944,
+        "y": 462,
+        "w": 213,
+        "h": 271
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "nose",
+      "name": "Nose (+2.5D Parallax)",
+      "nameZh": "鼻尖（高景深视差）",
+      "group": "face",
+      "zIndex": 13,
+      "pivot": [
+        1050,
+        661
+      ],
+      "meshCols": 2,
+      "meshRows": 2,
+      "src": "./characters/utopiaxc/parts/nose.png",
+      "bounds": {
+        "x": 1041,
+        "y": 650,
+        "w": 18,
+        "h": 19
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_sclera",
+      "name": "Right Sclera (Mask)",
+      "nameZh": "右眼眼白（蒙版）",
+      "group": "face",
+      "zIndex": 14,
+      "pivot": [
+        1000,
+        623
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/utopiaxc/parts/eye_R_sclera.png",
+      "bounds": {
+        "x": 971,
+        "y": 609,
+        "w": 52,
+        "h": 33
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_sclera",
+      "name": "Left Sclera (Mask)",
+      "nameZh": "左眼眼白（蒙版）",
+      "group": "face",
+      "zIndex": 15,
+      "pivot": [
+        1100,
+        623
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/utopiaxc/parts/eye_L_sclera.png",
+      "bounds": {
+        "x": 1075,
+        "y": 607,
+        "w": 53,
+        "h": 33
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_iris",
+      "name": "Right Iris (Jelly)",
+      "nameZh": "右眼虹膜（果冻物理）",
+      "group": "face",
+      "zIndex": 16,
+      "pivot": [
+        1000,
+        623
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/utopiaxc/parts/eye_R_iris.png",
+      "bounds": {
+        "x": 981,
+        "y": 603,
+        "w": 37,
+        "h": 39
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_L_iris",
+      "name": "Left Iris (Jelly)",
+      "nameZh": "左眼虹膜（果冻物理）",
+      "group": "face",
+      "zIndex": 17,
+      "pivot": [
+        1100,
+        623
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/utopiaxc/parts/eye_L_iris.png",
+      "bounds": {
+        "x": 1079,
+        "y": 602,
+        "w": 38,
+        "h": 38
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_R_highlight_sub",
+      "name": "Right Sub-Sparkle",
+      "nameZh": "右眼次高光",
+      "group": "face",
+      "zIndex": 18,
+      "pivot": [
+        1000,
+        623
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/utopiaxc/parts/eye_R_highlight_sub.png",
+      "bounds": {
+        "x": 986,
+        "y": 623,
+        "w": 29,
+        "h": 18
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_L_highlight_sub",
+      "name": "Left Sub-Sparkle",
+      "nameZh": "左眼次高光",
+      "group": "face",
+      "zIndex": 19,
+      "pivot": [
+        1100,
+        623
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/utopiaxc/parts/eye_L_highlight_sub.png",
+      "bounds": {
+        "x": 1083,
+        "y": 623,
+        "w": 32,
+        "h": 17
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_R_highlight_main",
+      "name": "Right Jelly Highlight",
+      "nameZh": "右眼果冻主高光",
+      "group": "face",
+      "zIndex": 20,
+      "pivot": [
+        1000,
+        623
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/utopiaxc/parts/eye_R_highlight_main.png",
+      "bounds": {
+        "x": 984,
+        "y": 614,
+        "w": 11,
+        "h": 10
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_L_highlight_main",
+      "name": "Left Jelly Highlight",
+      "nameZh": "左眼果冻主高光",
+      "group": "face",
+      "zIndex": 21,
+      "pivot": [
+        1100,
+        623
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/utopiaxc/parts/eye_L_highlight_main.png",
+      "bounds": {
+        "x": 1084,
+        "y": 612,
+        "w": 28,
+        "h": 15
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_R_starry",
+      "name": "Right Starry Highlight",
+      "nameZh": "右眼星芒（星星眼）",
+      "group": "face",
+      "zIndex": 22,
+      "pivot": [
+        1000,
+        623
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/utopiaxc/parts/eye_R_starry.png",
+      "bounds": {
+        "x": 991,
+        "y": 608,
+        "w": 18,
+        "h": 23
+      },
+      "visible": true,
+      "opacity": 0,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_L_starry",
+      "name": "Left Starry Highlight",
+      "nameZh": "左眼星芒（星星眼）",
+      "group": "face",
+      "zIndex": 23,
+      "pivot": [
+        1100,
+        623
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/utopiaxc/parts/eye_L_starry.png",
+      "bounds": {
+        "x": 1089,
+        "y": 605,
+        "w": 19,
+        "h": 24
+      },
+      "visible": true,
+      "opacity": 0,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_R_lashes_lower",
+      "name": "Right Lower Lash",
+      "nameZh": "右眼下睫毛",
+      "group": "face",
+      "zIndex": 24,
+      "pivot": [
+        1000,
+        623
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/utopiaxc/parts/eye_R_lashes_lower.png",
+      "bounds": {
+        "x": 966,
+        "y": 622,
+        "w": 48,
+        "h": 22
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_lashes_lower",
+      "name": "Left Lower Lash",
+      "nameZh": "左眼下睫毛",
+      "group": "face",
+      "zIndex": 25,
+      "pivot": [
+        1100,
+        623
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/utopiaxc/parts/eye_L_lashes_lower.png",
+      "bounds": {
+        "x": 1082,
+        "y": 622,
+        "w": 49,
+        "h": 20
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_lashes_upper",
+      "name": "Right Upper Lash",
+      "nameZh": "右眼上睫毛（路径变形）",
+      "group": "face",
+      "zIndex": 26,
+      "pivot": [
+        1000,
+        623
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/utopiaxc/parts/eye_R_lashes_upper.png",
+      "bounds": {
+        "x": 956,
+        "y": 602,
+        "w": 71,
+        "h": 34
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_lashes_upper",
+      "name": "Left Upper Lash",
+      "nameZh": "左眼上睫毛（路径变形）",
+      "group": "face",
+      "zIndex": 27,
+      "pivot": [
+        1100,
+        623
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/utopiaxc/parts/eye_L_lashes_upper.png",
+      "bounds": {
+        "x": 1067,
+        "y": 602,
+        "w": 75,
+        "h": 34
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_crease",
+      "name": "Right Double Eyelid",
+      "nameZh": "右眼双眼皮褶皱",
+      "group": "face",
+      "zIndex": 28,
+      "pivot": [
+        1000,
+        623
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/utopiaxc/parts/eye_R_crease.png",
+      "bounds": {
+        "x": 976,
+        "y": 597,
+        "w": 44,
+        "h": 9
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_crease",
+      "name": "Left Double Eyelid",
+      "nameZh": "左眼双眼皮褶皱",
+      "group": "face",
+      "zIndex": 29,
+      "pivot": [
+        1100,
+        623
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/utopiaxc/parts/eye_L_crease.png",
+      "bounds": {
+        "x": 1073,
+        "y": 595,
+        "w": 51,
+        "h": 11
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_closed",
+      "name": "Right Closed Smile",
+      "nameZh": "右眼微笑闭眼",
+      "group": "face",
+      "zIndex": 30,
+      "pivot": [
+        1000,
+        623
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/utopiaxc/parts/eye_R_closed.png",
+      "bounds": {
+        "x": 958,
+        "y": 606,
+        "w": 69,
+        "h": 25
+      },
+      "visible": true,
+      "opacity": 0
+    },
+    {
+      "id": "eye_L_closed",
+      "name": "Left Closed Smile",
+      "nameZh": "左眼微笑闭眼",
+      "group": "face",
+      "zIndex": 31,
+      "pivot": [
+        1100,
+        623
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/utopiaxc/parts/eye_L_closed.png",
+      "bounds": {
+        "x": 1070,
+        "y": 605,
+        "w": 69,
+        "h": 24
+      },
+      "visible": true,
+      "opacity": 0
+    },
+    {
+      "id": "mouth_cavity",
+      "name": "Mouth Cavity (Mask)",
+      "nameZh": "口腔内壁（蒙版）",
+      "group": "face",
+      "zIndex": 32,
+      "pivot": [
+        1050,
+        692
+      ],
+      "meshCols": 8,
+      "meshRows": 6,
+      "src": "./characters/utopiaxc/parts/mouth_cavity.png",
+      "bounds": {
+        "x": 1026,
+        "y": 676,
+        "w": 49,
+        "h": 34
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_tongue",
+      "name": "Mouth Tongue",
+      "nameZh": "舌头（蒙版裁剪）",
+      "group": "face",
+      "zIndex": 33,
+      "pivot": [
+        1050,
+        692
+      ],
+      "meshCols": 6,
+      "meshRows": 4,
+      "src": "./characters/utopiaxc/parts/mouth_tongue.png",
+      "bounds": {
+        "x": 1033,
+        "y": 687,
+        "w": 36,
+        "h": 23
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "mouth_cavity"
+    },
+    {
+      "id": "mouth_teeth",
+      "name": "Upper Teeth",
+      "nameZh": "上排牙齿（蒙版裁剪）",
+      "group": "face",
+      "zIndex": 34,
+      "pivot": [
+        1050,
+        692
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/utopiaxc/parts/mouth_teeth.png",
+      "bounds": {
+        "x": 1035,
+        "y": 677,
+        "w": 31,
+        "h": 8
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "mouth_cavity"
+    },
+    {
+      "id": "mouth_lip_open",
+      "name": "Open Lip Outline",
+      "nameZh": "张口唇线（A/I/E）",
+      "group": "face",
+      "zIndex": 35,
+      "pivot": [
+        1050,
+        692
+      ],
+      "meshCols": 8,
+      "meshRows": 6,
+      "src": "./characters/utopiaxc/parts/mouth_lip_open.png",
+      "bounds": {
+        "x": 1026,
+        "y": 676,
+        "w": 49,
+        "h": 33
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_pout",
+      "name": "Rounded Pout O/U",
+      "nameZh": "嘟嘴圆唇（O/U 专用）",
+      "group": "face",
+      "zIndex": 36,
+      "pivot": [
+        1050,
+        692
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/utopiaxc/parts/mouth_pout.png",
+      "bounds": {
+        "x": 1042,
+        "y": 680,
+        "w": 17,
+        "h": 22
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_closed",
+      "name": "Closed Lip Line",
+      "nameZh": "闭口微笑唇线",
+      "group": "face",
+      "zIndex": 37,
+      "pivot": [
+        1050,
+        692
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/utopiaxc/parts/mouth_closed.png",
+      "bounds": {
+        "x": 1034,
+        "y": 686,
+        "w": 33,
+        "h": 14
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "brow_R",
+      "name": "Right Eyebrow (Path)",
+      "nameZh": "右眉毛（三点曲线）",
+      "group": "face",
+      "zIndex": 38,
+      "pivot": [
+        1000,
+        582
+      ],
+      "meshCols": 8,
+      "meshRows": 2,
+      "src": "./characters/utopiaxc/parts/brow_R.png",
+      "bounds": {
+        "x": 961,
+        "y": 575,
+        "w": 63,
+        "h": 18
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "brow_L",
+      "name": "Left Eyebrow (Path)",
+      "nameZh": "左眉毛（三点曲线）",
+      "group": "face",
+      "zIndex": 39,
+      "pivot": [
+        1100,
+        582
+      ],
+      "meshCols": 8,
+      "meshRows": 2,
+      "src": "./characters/utopiaxc/parts/brow_L.png",
+      "bounds": {
+        "x": 1067,
+        "y": 572,
+        "w": 63,
+        "h": 15
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "glasses",
+      "name": "Round Gold Glasses",
+      "nameZh": "圆框金丝眼镜",
+      "group": "face",
+      "zIndex": 40,
+      "pivot": [
+        1050,
+        632
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/utopiaxc/parts/glasses.png",
+      "bounds": {
+        "x": 952,
+        "y": 598,
+        "w": 191,
+        "h": 67
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_side_R",
+      "name": "Right Side Hair (3-Step)",
+      "nameZh": "右侧发（独立三段摆）",
+      "group": "hair",
+      "zIndex": 41,
+      "pivot": [
+        954,
+        495
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/utopiaxc/parts/hair_side_R.png",
+      "bounds": {
+        "x": 860,
+        "y": 436,
+        "w": 186,
+        "h": 603
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_side_L",
+      "name": "Left Side Hair (3-Step)",
+      "nameZh": "左侧发（独立三段摆）",
+      "group": "hair",
+      "zIndex": 42,
+      "pivot": [
+        1146,
+        495
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/utopiaxc/parts/hair_side_L.png",
+      "bounds": {
+        "x": 1043,
+        "y": 436,
+        "w": 182,
+        "h": 599
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_bangs",
+      "name": "Center Bangs & Hairpin",
+      "nameZh": "前刘海与金书发夹",
+      "group": "hair",
+      "zIndex": 43,
+      "pivot": [
+        1050,
+        465
+      ],
+      "meshCols": 14,
+      "meshRows": 12,
+      "src": "./characters/utopiaxc/parts/hair_bangs.png",
+      "bounds": {
+        "x": 909,
+        "y": 418,
+        "w": 264,
+        "h": 312
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "bow_head_R",
+      "name": "Right Hair Ribbon",
+      "nameZh": "右酒红侧发蝴蝶结",
+      "group": "accessory",
+      "zIndex": 44,
+      "pivot": [
+        902,
+        552
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/utopiaxc/parts/bow_head_R.png",
+      "bounds": {
+        "x": 863,
+        "y": 558,
+        "w": 64,
+        "h": 163
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "bow_head_L",
+      "name": "Left Hair Ribbon",
+      "nameZh": "左酒红侧发蝴蝶结",
+      "group": "accessory",
+      "zIndex": 45,
+      "pivot": [
+        1198,
+        552
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/utopiaxc/parts/bow_head_L.png",
+      "bounds": {
+        "x": 1112,
+        "y": 521,
+        "w": 127,
+        "h": 201
+      },
+      "visible": true,
+      "opacity": 1
+    }
+  ]
+}
