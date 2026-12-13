@@ -55,6 +55,12 @@
           "desc": "畅所欲言",
           "url": "https://blog.utopiaxc.com/comments",
           "visible": true
+        },
+        {
+          "name": "AI OC",
+          "desc": "全AI生成的Live2D OC站",
+          "url": "https://oc.utopiaxc.com/",
+          "visible": true
         }
       ]
     },
